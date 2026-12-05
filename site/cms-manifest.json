@@ -1,0 +1,3167 @@
+{
+ "version": 1,
+ "sections": [
+  {
+   "id": "head",
+   "label": "Search & browser tab"
+  },
+  {
+   "id": "page",
+   "label": "Header, footer & other"
+  },
+  {
+   "id": "top",
+   "label": "Top slider"
+  },
+  {
+   "id": "marquee",
+   "label": "Scrolling banner"
+  },
+  {
+   "id": "highlights",
+   "label": "Highlights strip (food, popcorn, games)"
+  },
+  {
+   "id": "commercial",
+   "label": "Commercial"
+  },
+  {
+   "id": "brewery",
+   "label": "Brewery · Seven barrels. Twelve tanks. One block of Washingt"
+  },
+  {
+   "id": "drinks",
+   "label": "Drinks · Rocks in the glass, not in the beer."
+  },
+  {
+   "id": "events",
+   "label": "Events · The nights you know aren't going anywhere."
+  },
+  {
+   "id": "games",
+   "label": "Games · Your phone is the controller."
+  },
+  {
+   "id": "rewards",
+   "label": "Rewards · Every dollar counts."
+  },
+  {
+   "id": "singles",
+   "label": "Singles · Meet someone who's actually here."
+  },
+  {
+   "id": "about",
+   "label": "About · Built on gravel."
+  },
+  {
+   "id": "visit",
+   "label": "Visit · Come get rocked."
+  }
+ ],
+ "items": [
+  {
+   "k": "head.title",
+   "sec": "head",
+   "type": "text",
+   "label": "Browser tab title",
+   "tag": "title",
+   "default": "GravCap Brewing · Oxford, MI · Beer brewed here, games, trivia and events"
+  },
+  {
+   "k": "head.desc",
+   "sec": "head",
+   "type": "text",
+   "label": "Search description",
+   "tag": "meta",
+   "default": "GravCap Brewing (Gravel Capital Brewing) in downtown Oxford, Michigan. Beer brewed on our own 7-barrel system, free popcorn, Euchre Tuesdays, Top of the Tap List Wednesdays, Bar Trivia Thursdays and big-screen bar games."
+  },
+  {
+   "k": "page.1",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Skip to content"
+  },
+  {
+   "k": "nav.1",
+   "sec": "page",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/logo.webp",
+   "alt": "",
+   "w": "40",
+   "h": "46"
+  },
+  {
+   "k": "nav.2",
+   "sec": "page",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "GravCap"
+  },
+  {
+   "k": "nav.3",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Brewery"
+  },
+  {
+   "k": "nav.4",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Drinks"
+  },
+  {
+   "k": "nav.5",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Events"
+  },
+  {
+   "k": "nav.6",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Games"
+  },
+  {
+   "k": "nav.7",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Rewards"
+  },
+  {
+   "k": "nav.8",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Singles"
+  },
+  {
+   "k": "nav.9",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Visit"
+  },
+  {
+   "k": "nav.10",
+   "sec": "page",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "This week"
+  },
+  {
+   "k": "top.1",
+   "sec": "top",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/bar-wide.webp",
+   "alt": "The GravCap bar with the tap wall and beer chalkboards",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "top.2",
+   "sec": "top",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Craft beer · wine · cider · seltzer · Rocktails"
+  },
+  {
+   "k": "top.3",
+   "sec": "top",
+   "type": "text",
+   "label": "Big heading",
+   "tag": "h1",
+   "default": "Get {rocked.}"
+  },
+  {
+   "k": "top.4",
+   "sec": "top",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "A rotating tap wall, flights you build yourself, and free movie-theatre popcorn every day we're open. Pull up a stool on Washington Street."
+  },
+  {
+   "k": "top.5",
+   "sec": "top",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "See what's pouring"
+  },
+  {
+   "k": "top.6",
+   "sec": "top",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Find us"
+  },
+  {
+   "k": "top.7",
+   "sec": "top",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/tanks.webp",
+   "alt": "Stainless fermentation tanks in the GravCap brewhouse",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "top.8",
+   "sec": "top",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Brewed on site · 7-barrel brewhouse"
+  },
+  {
+   "k": "top.9",
+   "sec": "top",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Brewed {right here.}"
+  },
+  {
+   "k": "top.10",
+   "sec": "top",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "Our beer is brewed in the tanks behind the glass, not trucked in. Fresh, local and made in downtown Oxford."
+  },
+  {
+   "k": "top.11",
+   "sec": "top",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Tour the brewery"
+  },
+  {
+   "k": "top.12",
+   "sec": "top",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/saloon.webp",
+   "alt": "GravCap Saloon blackjack on the bar TV with the dealer dog",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "top.13",
+   "sec": "top",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Seven big-screen games · free to play"
+  },
+  {
+   "k": "top.14",
+   "sec": "top",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Your phone is {the controller.}"
+  },
+  {
+   "k": "top.15",
+   "sec": "top",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "Scan the QR code on any TV and you're in: bowling, go-karts, blackjack with a dog dealer, pool and more. No app, no money on the line."
+  },
+  {
+   "k": "top.16",
+   "sec": "top",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Watch them play"
+  },
+  {
+   "k": "top.17",
+   "sec": "top",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/aerial.webp",
+   "alt": "Downtown Oxford, Michigan from above",
+   "w": "1200",
+   "h": "900"
+  },
+  {
+   "k": "top.18",
+   "sec": "top",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Tuesday · Wednesday · Thursday · 7 PM"
+  },
+  {
+   "k": "top.19",
+   "sec": "top",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Same nights. {Same crew.}"
+  },
+  {
+   "k": "top.20",
+   "sec": "top",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "Euchre Tuesdays, Top of the Tap List Wednesdays and Bar Trivia Thursdays keep rolling through the change in ownership. Bring your team back."
+  },
+  {
+   "k": "top.21",
+   "sec": "top",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "See the lineup"
+  },
+  {
+   "k": "top.22",
+   "sec": "top",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/flight.webp",
+   "alt": "A flight of four beers on a wooden paddle",
+   "w": "1600",
+   "h": "1200"
+  },
+  {
+   "k": "top.23",
+   "sec": "top",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "GravCap Rewards · 1 point per $1"
+  },
+  {
+   "k": "top.24",
+   "sec": "top",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Drink local. {Earn local.}"
+  },
+  {
+   "k": "top.25",
+   "sec": "top",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "Every dollar on your bill earns a point toward fries, a burger, a GravCap tee or 20 wings. Your phone number is your card."
+  },
+  {
+   "k": "top.26",
+   "sec": "top",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "How rewards work"
+  },
+  {
+   "k": "marquee.1",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Brewed in Oxford"
+  },
+  {
+   "k": "marquee.2",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "★"
+  },
+  {
+   "k": "marquee.3",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Free popcorn every day"
+  },
+  {
+   "k": "marquee.4",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "★"
+  },
+  {
+   "k": "marquee.5",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Euchre Tuesdays"
+  },
+  {
+   "k": "marquee.6",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "★"
+  },
+  {
+   "k": "marquee.7",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Top of the Tap List Wednesdays"
+  },
+  {
+   "k": "marquee.8",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "★"
+  },
+  {
+   "k": "marquee.9",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Bar Trivia Thursdays"
+  },
+  {
+   "k": "marquee.10",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "★"
+  },
+  {
+   "k": "marquee.11",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Food is coming!"
+  },
+  {
+   "k": "marquee.12",
+   "sec": "marquee",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "★"
+  },
+  {
+   "k": "highlights.1",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Food is coming!"
+  },
+  {
+   "k": "highlights.2",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "A new kitchen menu is on the way."
+  },
+  {
+   "k": "highlights.3",
+   "sec": "highlights",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/food/smash-burger.webp",
+   "alt": "A pub smash burger with melted cheese, tomato and lettuce on a wooden board",
+   "w": "900",
+   "h": "675"
+  },
+  {
+   "k": "highlights.4",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "Pub Smash Burger"
+  },
+  {
+   "k": "highlights.5",
+   "sec": "highlights",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/food/pretzel.webp",
+   "alt": "A soft salted pretzel with beer cheese and dips on a bar",
+   "w": "900",
+   "h": "675"
+  },
+  {
+   "k": "highlights.6",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "Soft Pretzel & Beer Cheese"
+  },
+  {
+   "k": "highlights.7",
+   "sec": "highlights",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/food/wings.webp",
+   "alt": "Glazed chicken wings on a dark plate",
+   "w": "900",
+   "h": "675"
+  },
+  {
+   "k": "highlights.8",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "Wings"
+  },
+  {
+   "k": "highlights.9",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Free popcorn"
+  },
+  {
+   "k": "highlights.10",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Movie-theatre pop, all day, every day we're open."
+  },
+  {
+   "k": "highlights.11",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Big-screen games"
+  },
+  {
+   "k": "highlights.12",
+   "sec": "highlights",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Bowl, race, deal and shoot from your phone. Just scan the QR code."
+  },
+  {
+   "k": "commercial.1",
+   "sec": "commercial",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Unmute"
+  },
+  {
+   "k": "brewery.1",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "The brewery"
+  },
+  {
+   "k": "brewery.2",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Seven barrels. {Twelve tanks.} One block of Washington Street."
+  },
+  {
+   "k": "brewery.3",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "GravCap isn't a bar that buys beer. It's a working brewery with the brewhouse right behind the glass. Here's what's back there and how a batch gets from grain to glass."
+  },
+  {
+   "k": "brewery.4",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "7",
+   "count": true
+  },
+  {
+   "k": "brewery.5",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "barrel brewhouse"
+  },
+  {
+   "k": "brewery.6",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "217",
+   "count": true
+  },
+  {
+   "k": "brewery.7",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "gallons per batch"
+  },
+  {
+   "k": "brewery.8",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "6",
+   "count": true
+  },
+  {
+   "k": "brewery.9",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "fermentation tanks"
+  },
+  {
+   "k": "brewery.10",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "3",
+   "count": true
+  },
+  {
+   "k": "brewery.11",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "brite tanks for carbonating"
+  },
+  {
+   "k": "brewery.12",
+   "sec": "brewery",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/brewhouse.webp",
+   "alt": "The brewhouse seen through the hallway window, lit purple",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "brewery.13",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Photo tag",
+   "tag": "figcaption",
+   "default": "The brewhouse window"
+  },
+  {
+   "k": "brewery.14",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "The kit"
+  },
+  {
+   "k": "brewery.15",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Brewhouse"
+  },
+  {
+   "k": "brewery.16",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "A 7-barrel system. One US barrel is 31 gallons, so a full batch is about 217 gallons of beer."
+  },
+  {
+   "k": "brewery.17",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Hot side"
+  },
+  {
+   "k": "brewery.18",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "3 brewing vessels, including the mash tun and the boil kettle."
+  },
+  {
+   "k": "brewery.19",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Fermentation"
+  },
+  {
+   "k": "brewery.20",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "6 fermentation tanks, so several beers can be working at once."
+  },
+  {
+   "k": "brewery.21",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Brite tanks"
+  },
+  {
+   "k": "brewery.22",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "3 brite tanks, where finished beer is chilled, clarified and carbonated before it's kegged."
+  },
+  {
+   "k": "brewery.23",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Installed"
+  },
+  {
+   "k": "brewery.24",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "November 2016, in this building."
+  },
+  {
+   "k": "brewery.25",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Grain to glass"
+  },
+  {
+   "k": "brewery.26",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "01"
+  },
+  {
+   "k": "brewery.27",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Mash"
+  },
+  {
+   "k": "brewery.28",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Crushed malt soaks in hot water in the mash tun. The heat turns the grain's starches into sugar, and the sweet liquid, called wort, is drained off."
+  },
+  {
+   "k": "brewery.29",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "02"
+  },
+  {
+   "k": "brewery.30",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Boil"
+  },
+  {
+   "k": "brewery.31",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "The wort rolls into the boil kettle. Hops go in along the way, early for bitterness and later for aroma."
+  },
+  {
+   "k": "brewery.32",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "03"
+  },
+  {
+   "k": "brewery.33",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Chill"
+  },
+  {
+   "k": "brewery.34",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Hot wort runs through a heat exchanger, which drops it to yeast-friendly temperature on its way into a fermenter."
+  },
+  {
+   "k": "brewery.35",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "04"
+  },
+  {
+   "k": "brewery.36",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Ferment"
+  },
+  {
+   "k": "brewery.37",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Yeast goes to work in one of the six fermenters, turning sugar into alcohol and CO₂ and building the beer's flavor."
+  },
+  {
+   "k": "brewery.38",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "05"
+  },
+  {
+   "k": "brewery.39",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Crash & carbonate"
+  },
+  {
+   "k": "brewery.40",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "The beer is cold-crashed so the yeast drops out, then moved to a brite tank to clear up and pick up its fizz."
+  },
+  {
+   "k": "brewery.41",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "06"
+  },
+  {
+   "k": "brewery.42",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Keg & pour"
+  },
+  {
+   "k": "brewery.43",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Into kegs, onto the tap wall, into your flight. Cans and growlers go home with you."
+  },
+  {
+   "k": "brewery.44",
+   "sec": "brewery",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "The equipment also makes GravCap's in-house wine and cider. Process overview based on gravcapbrewing.com's \"About the brewing process\" page and standard brewing practice."
+  },
+  {
+   "k": "brewery.45",
+   "sec": "brewery",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/tanks.webp",
+   "alt": "Fermentation tanks lined up in the brewhouse",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "brewery.46",
+   "sec": "brewery",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/taps-wall.webp",
+   "alt": "Chrome tap handles along the tap wall",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "brewery.47",
+   "sec": "brewery",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/growler.webp",
+   "alt": "A GravCap growler on a patio table",
+   "w": "700",
+   "h": "716"
+  },
+  {
+   "k": "drinks.1",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Drinks & menu"
+  },
+  {
+   "k": "drinks.2",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Rocks in the glass,\n{not in the beer.}"
+  },
+  {
+   "k": "drinks.3",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "A rotating lineup of craft beer, wine, cider, seltzer and Rocktails, poured at a 60-foot bar. Can't pick? Ask for a flight and taste your way down the wall."
+  },
+  {
+   "k": "drinks.4",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Rotating taps, always changing"
+  },
+  {
+   "k": "drinks.5",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Flights: mix and match anything you want to try"
+  },
+  {
+   "k": "drinks.6",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Cans and growlers to go. Just ask the bartender"
+  },
+  {
+   "k": "drinks.7",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Wine, cider, seltzer, Rocktails and soft drinks"
+  },
+  {
+   "k": "drinks.8",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Drink categories come from GravCap's current public listing. [Confirm for new ownership]"
+  },
+  {
+   "k": "drinks.9",
+   "sec": "drinks",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/taps-bar.webp",
+   "alt": "Tap handles above the bar top",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "drinks.10",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Photo tag",
+   "tag": "span",
+   "default": "The tap wall"
+  },
+  {
+   "k": "drinks.11",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "The board"
+  },
+  {
+   "k": "drinks.12",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Chip",
+   "tag": "span",
+   "default": "SAMPLE MENU · not final"
+  },
+  {
+   "k": "drinks.13",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "These items are sample data from our back-office system, not the real menu. Real beers, food and prices go here once they're confirmed. [Real tap list TBD] [Real food menu TBD]"
+  },
+  {
+   "k": "drinks.14",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "On draft"
+  },
+  {
+   "k": "drinks.15",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "House IPA"
+  },
+  {
+   "k": "drinks.16",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Gravel Pils"
+  },
+  {
+   "k": "drinks.17",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Oxford Stout"
+  },
+  {
+   "k": "drinks.18",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Beer Flight"
+  },
+  {
+   "k": "drinks.19",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Starters & sides"
+  },
+  {
+   "k": "drinks.20",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Soft Pretzel & Beer Cheese"
+  },
+  {
+   "k": "drinks.21",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Wings"
+  },
+  {
+   "k": "drinks.22",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Caesar Salad"
+  },
+  {
+   "k": "drinks.23",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Basket of Fries"
+  },
+  {
+   "k": "drinks.24",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Burgers & sandwiches"
+  },
+  {
+   "k": "drinks.25",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Pub Smash Burger"
+  },
+  {
+   "k": "drinks.26",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Crispy Chicken Sandwich"
+  },
+  {
+   "k": "drinks.27",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Reuben"
+  },
+  {
+   "k": "drinks.28",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Club Sandwich"
+  },
+  {
+   "k": "drinks.29",
+   "sec": "drinks",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "Cocktails & wine"
+  },
+  {
+   "k": "drinks.30",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Oak & Gravel Old Fashioned"
+  },
+  {
+   "k": "drinks.31",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "House Margarita"
+  },
+  {
+   "k": "drinks.32",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "House Cabernet"
+  },
+  {
+   "k": "drinks.33",
+   "sec": "drinks",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "House Chardonnay"
+  },
+  {
+   "k": "events.1",
+   "sec": "events",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Events & tickets"
+  },
+  {
+   "k": "events.2",
+   "sec": "events",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "The nights you know {aren't going anywhere.}"
+  },
+  {
+   "k": "events.3",
+   "sec": "events",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "New owners, same weekly lineup. The game nights regulars have built their week around keep running through the change in ownership, every week at 7 PM."
+  },
+  {
+   "k": "events.4",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Tue"
+  },
+  {
+   "k": "events.5",
+   "sec": "events",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Euchre Tuesdays"
+  },
+  {
+   "k": "events.6",
+   "sec": "events",
+   "type": "text",
+   "label": "When",
+   "tag": "p",
+   "default": "Every Tuesday · 7–10 PM"
+  },
+  {
+   "k": "events.7",
+   "sec": "events",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "$10 buy-in. No partner needed. Show up, get dealt in."
+  },
+  {
+   "k": "events.8",
+   "sec": "events",
+   "type": "text",
+   "label": "Since",
+   "tag": "p",
+   "default": "A GravCap Tuesday since 2019"
+  },
+  {
+   "k": "events.9",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Wed"
+  },
+  {
+   "k": "events.10",
+   "sec": "events",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Top of the Tap List"
+  },
+  {
+   "k": "events.11",
+   "sec": "events",
+   "type": "text",
+   "label": "When",
+   "tag": "p",
+   "default": "Every Wednesday · 7–10 PM"
+  },
+  {
+   "k": "events.12",
+   "sec": "events",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Survey-style trivia, similar to Opinion Nation, with the same energy and fun. Guess the most popular answers — the first team to name one claims it."
+  },
+  {
+   "k": "events.13",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Thu"
+  },
+  {
+   "k": "events.14",
+   "sec": "events",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Bar Trivia"
+  },
+  {
+   "k": "events.15",
+   "sec": "events",
+   "type": "text",
+   "label": "When",
+   "tag": "p",
+   "default": "Every Thursday · 7–10 PM"
+  },
+  {
+   "k": "events.16",
+   "sec": "events",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Grab a team, name it something clever, play for bragging rights. Free to play."
+  },
+  {
+   "k": "events.17",
+   "sec": "events",
+   "type": "text",
+   "label": "Since",
+   "tag": "p",
+   "default": "A Thursday tradition since 2019"
+  },
+  {
+   "k": "events.18",
+   "sec": "events",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Coming up"
+  },
+  {
+   "k": "events.19",
+   "sec": "events",
+   "type": "text",
+   "label": "Date",
+   "tag": "time",
+   "default": "Sat · Dec 12 · 1 PM"
+  },
+  {
+   "k": "events.20",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Cookie Decorating"
+  },
+  {
+   "k": "events.21",
+   "sec": "events",
+   "type": "text",
+   "label": "Date",
+   "tag": "time",
+   "default": "Fri · Dec 18 · 5 PM"
+  },
+  {
+   "k": "events.22",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Cookie decorating with Rollin Dough Cookie Co."
+  },
+  {
+   "k": "events.23",
+   "sec": "events",
+   "type": "text",
+   "label": "Date",
+   "tag": "time",
+   "default": "Sun · Dec 20 · 12 PM"
+  },
+  {
+   "k": "events.24",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Blankets & Brews"
+  },
+  {
+   "k": "events.25",
+   "sec": "events",
+   "type": "text",
+   "label": "Date",
+   "tag": "time",
+   "default": "Sun · Jan 3 · 12 PM"
+  },
+  {
+   "k": "events.26",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Blankets & Brews"
+  },
+  {
+   "k": "events.27",
+   "sec": "events",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Regulars on the calendar"
+  },
+  {
+   "k": "events.28",
+   "sec": "events",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Acts and nights that come back to GravCap through the year. Watch for dates."
+  },
+  {
+   "k": "events.29",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Dueling Pianos"
+  },
+  {
+   "k": "events.30",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Music Bingo"
+  },
+  {
+   "k": "events.31",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Karaoke / Open Mic Night"
+  },
+  {
+   "k": "events.32",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "In Harmony's Way"
+  },
+  {
+   "k": "events.33",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Indigo Moon"
+  },
+  {
+   "k": "events.34",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "John Finan"
+  },
+  {
+   "k": "events.35",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Off the Cuff"
+  },
+  {
+   "k": "events.36",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "AJ Kish"
+  },
+  {
+   "k": "events.37",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Hunter House Food Truck"
+  },
+  {
+   "k": "events.38",
+   "sec": "events",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "Kairo's Pizza"
+  },
+  {
+   "k": "events.39",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Tickets"
+  },
+  {
+   "k": "events.40",
+   "sec": "events",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Live shows and classes sell through Square. [Ticket link TBD]"
+  },
+  {
+   "k": "events.41",
+   "sec": "events",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Get event news"
+  },
+  {
+   "k": "events.42",
+   "sec": "events",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Snapshot of the GravCap events calendar in our back office, Dec 3, 2026. Dates can change."
+  },
+  {
+   "k": "games.1",
+   "sec": "games",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Games on the big screens"
+  },
+  {
+   "k": "games.2",
+   "sec": "games",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Your phone is the {controller.}"
+  },
+  {
+   "k": "games.3",
+   "sec": "games",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "Every game runs on the bar TVs and plays from your phone's browser. Scan the QR code on the screen, type a name, snap a selfie if you want, and you're in. Free play only. Tap a game to watch it in action."
+  },
+  {
+   "k": "games.4",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Meet the dealer."
+  },
+  {
+   "k": "games.5",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "He's got a bow tie, tiny glasses and zero mercy. He deals blackjack at the GravCap Saloon, hosts card nights and has opinions about your bet."
+  },
+  {
+   "k": "games.6",
+   "sec": "games",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Free play only. Nothing to win but glory."
+  },
+  {
+   "k": "games.7",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/lanes.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.8",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "GravCap Lanes"
+  },
+  {
+   "k": "games.9",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Whole-bar bowling. Up to 24 people bowl at once, everyone on their own lane."
+  },
+  {
+   "k": "games.10",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** turn your phone to aim, or slide a finger along the lane, then roll."
+  },
+  {
+   "k": "games.11",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** the whole bar bowls the same frame, and the board updates live."
+  },
+  {
+   "k": "games.12",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/gp.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.13",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Grand Prix"
+  },
+  {
+   "k": "games.14",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Go-kart racing for up to 24 karts on one track."
+  },
+  {
+   "k": "games.15",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** tilt your phone to steer, or use the touch zones."
+  },
+  {
+   "k": "games.16",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** the GravCap dog reacts on screen to the start, the lead and the crashes."
+  },
+  {
+   "k": "games.17",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/shoot.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.18",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Fair Shot"
+  },
+  {
+   "k": "games.19",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "A carnival shooting gallery on the big screen."
+  },
+  {
+   "k": "games.20",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** point your phone at the TV or drag to aim, then tap FIRE."
+  },
+  {
+   "k": "games.21",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** a new scene rolls by every 10 seconds, and your selfie is on screen when you aim."
+  },
+  {
+   "k": "games.22",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/saloon.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.23",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "GravCap Saloon"
+  },
+  {
+   "k": "games.24",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Blackjack against the dealer dog, with the whole room at one table."
+  },
+  {
+   "k": "games.25",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** place a free-play bet, then tap Hit, Stand or Double."
+  },
+  {
+   "k": "games.26",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** the dog reacts to the big wins and tough breaks, and nobody loses real money."
+  },
+  {
+   "k": "games.27",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/felt.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.28",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "8-Ball: The Felt"
+  },
+  {
+   "k": "games.29",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Head-to-head pool, with a dozen tables running at once on the TV."
+  },
+  {
+   "k": "games.30",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** drag to aim, pull back on the pad and let go to shoot."
+  },
+  {
+   "k": "games.31",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** real ball physics, and a dozen racks going at once."
+  },
+  {
+   "k": "games.32",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/cards.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.33",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Card Night"
+  },
+  {
+   "k": "games.34",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Hold'em, Euchre, Spades or Rummy for up to 24 players."
+  },
+  {
+   "k": "games.35",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** your cards stay private on your phone. Tap to play them."
+  },
+  {
+   "k": "games.36",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** heat winners advance to the six-seat Gravel Capital Final Table."
+  },
+  {
+   "k": "games.37",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/trivia.webp",
+   "alt": "",
+   "w": "1280",
+   "h": "720"
+  },
+  {
+   "k": "games.38",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Quickfire Trivia"
+  },
+  {
+   "k": "games.39",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Rapid rounds on the TV, from sports and beer to \"around here.\""
+  },
+  {
+   "k": "games.40",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**How:** read the question on the screen, tap your answer on your phone."
+  },
+  {
+   "k": "games.41",
+   "sec": "games",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it's fun:** it runs on the bar TV whenever another game isn't on, so you can jump in anytime."
+  },
+  {
+   "k": "games.42",
+   "sec": "games",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "How to jump in"
+  },
+  {
+   "k": "games.43",
+   "sec": "games",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "**Scan** the QR code on any TV."
+  },
+  {
+   "k": "games.44",
+   "sec": "games",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "**Name** yourself and add a selfie if you like. It follows you to every GravCap game."
+  },
+  {
+   "k": "games.45",
+   "sec": "games",
+   "type": "text",
+   "label": "List item",
+   "tag": "li",
+   "default": "**Play.** No download, no account, no money."
+  },
+  {
+   "k": "games.46",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/phone-cards.webp",
+   "alt": "Card Night on a phone",
+   "w": "300",
+   "h": "650"
+  },
+  {
+   "k": "games.47",
+   "sec": "games",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/games/phone-lanes.webp",
+   "alt": "Bowling aim screen on a phone",
+   "w": "300",
+   "h": "650"
+  },
+  {
+   "k": "games.48",
+   "sec": "games",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Clips and screens are recorded from our real game builds with test players; player names are test names."
+  },
+  {
+   "k": "rewards.1",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "GravCap Rewards"
+  },
+  {
+   "k": "rewards.2",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Every dollar {counts.}"
+  },
+  {
+   "k": "rewards.3",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Earn **1 point for every $1** on your bill, before tax and tip. Points turn into food and GravCap gear. No card to carry and nothing to download. Your phone number is your account."
+  },
+  {
+   "k": "rewards.4",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Join on your next visit"
+  },
+  {
+   "k": "rewards.5",
+   "sec": "rewards",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/logo.webp",
+   "alt": "",
+   "w": null,
+   "h": null
+  },
+  {
+   "k": "rewards.6",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "GRAVCAP"
+  },
+  {
+   "k": "rewards.7",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "small",
+   "default": "Your points"
+  },
+  {
+   "k": "rewards.8",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "[0]"
+  },
+  {
+   "k": "rewards.9",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "points"
+  },
+  {
+   "k": "rewards.10",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "em",
+   "default": "Sample progress toward your next reward"
+  },
+  {
+   "k": "rewards.11",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "150"
+  },
+  {
+   "k": "rewards.12",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Fries + a soft drink"
+  },
+  {
+   "k": "rewards.13",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "200"
+  },
+  {
+   "k": "rewards.14",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Burger or sandwich"
+  },
+  {
+   "k": "rewards.15",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "350"
+  },
+  {
+   "k": "rewards.16",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "GravCap T-shirt"
+  },
+  {
+   "k": "rewards.17",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Sample screen"
+  },
+  {
+   "k": "rewards.18",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "1"
+  },
+  {
+   "k": "rewards.19",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Join in your browser"
+  },
+  {
+   "k": "rewards.20",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Open the GravCap app from the QR code at the bar. Phone number, first name, selfie. Done."
+  },
+  {
+   "k": "rewards.21",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "2"
+  },
+  {
+   "k": "rewards.22",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Check in & pay"
+  },
+  {
+   "k": "rewards.23",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Scan the code on your table. When your bill is paid, the points land on your account."
+  },
+  {
+   "k": "rewards.24",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "3"
+  },
+  {
+   "k": "rewards.25",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Cash in"
+  },
+  {
+   "k": "rewards.26",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Pick a reward in the app, show the code to your server, and it comes off your tab."
+  },
+  {
+   "k": "rewards.27",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "The ladder"
+  },
+  {
+   "k": "rewards.28",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "100"
+  },
+  {
+   "k": "rewards.29",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "$10 Uber ride credit __coming to the app__"
+  },
+  {
+   "k": "rewards.30",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "150"
+  },
+  {
+   "k": "rewards.31",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Fries + a soft drink"
+  },
+  {
+   "k": "rewards.32",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "200"
+  },
+  {
+   "k": "rewards.33",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Burger or sandwich"
+  },
+  {
+   "k": "rewards.34",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "350"
+  },
+  {
+   "k": "rewards.35",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "GravCap T-shirt"
+  },
+  {
+   "k": "rewards.36",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "400"
+  },
+  {
+   "k": "rewards.37",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "20 wings"
+  },
+  {
+   "k": "rewards.38",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Rungs are our current plan and can change. Points start once table check-in opens. [Launch date TBD]"
+  },
+  {
+   "k": "rewards.39",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Table service"
+  },
+  {
+   "k": "rewards.40",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Refill. Call my server. Ready for check. One tap from your table, no waving."
+  },
+  {
+   "k": "rewards.41",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Your profile"
+  },
+  {
+   "k": "rewards.42",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Sign up once and we remember you, your points and your selfie for the games."
+  },
+  {
+   "k": "rewards.43",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Rewards ready"
+  },
+  {
+   "k": "rewards.44",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "When you have a reward waiting, your server sees it, so you never forget to cash in."
+  },
+  {
+   "k": "rewards.45",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Coming to the GravCap app"
+  },
+  {
+   "k": "rewards.46",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Next"
+  },
+  {
+   "k": "rewards.47",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Scan & Win at your table"
+  },
+  {
+   "k": "rewards.48",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Check in at your table and play a quick scan-to-win game while you wait for your next round."
+  },
+  {
+   "k": "rewards.49",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Next"
+  },
+  {
+   "k": "rewards.50",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "GravCap on Facebook Live"
+  },
+  {
+   "k": "rewards.51",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Our Facebook Live streams tie right into the app, so the bar and your phone play together. [Details TBD]"
+  },
+  {
+   "k": "rewards.52",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Then"
+  },
+  {
+   "k": "rewards.53",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "The GravCap shop"
+  },
+  {
+   "k": "rewards.54",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "GravCap apparel for pickup or shipping, plus digital and physical gift cards, paid through Square."
+  },
+  {
+   "k": "rewards.55",
+   "sec": "rewards",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Order and dates aren't set. These are planned features, and what's finally released may differ."
+  },
+  {
+   "k": "singles.1",
+   "sec": "singles",
+   "type": "text",
+   "label": "Chip",
+   "tag": "span",
+   "default": "Preview"
+  },
+  {
+   "k": "singles.2",
+   "sec": "singles",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Meet someone {who's actually here.}"
+  },
+  {
+   "k": "singles.3",
+   "sec": "singles",
+   "type": "text",
+   "label": "Intro",
+   "tag": "p",
+   "default": "No endless swiping through people three towns away. GravCap Singles only shows people checked in at GravCap right now, and nobody sees your photo until you say so."
+  },
+  {
+   "k": "singles.4",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Opt in, every visit"
+  },
+  {
+   "k": "singles.5",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** Singles is off until you switch it on, and you opt in fresh each visit."
+  },
+  {
+   "k": "singles.6",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** you're never \"on the market\" by accident."
+  },
+  {
+   "k": "singles.7",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Only people in the room"
+  },
+  {
+   "k": "singles.8",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** you only see guests who are checked in at GravCap right now."
+  },
+  {
+   "k": "singles.9",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** a match means you can say hi tonight, not text for three weeks."
+  },
+  {
+   "k": "singles.10",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Your selfie stays private"
+  },
+  {
+   "k": "singles.11",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** others see your first name and a blurred placeholder. Your photo shows only to people you approve."
+  },
+  {
+   "k": "singles.12",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** you decide who sees you."
+  },
+  {
+   "k": "singles.13",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "It's mutual or it's nothing"
+  },
+  {
+   "k": "singles.14",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** a match only happens when both of you say yes. A no quietly hides you from each other."
+  },
+  {
+   "k": "singles.15",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** no awkward one-way interest."
+  },
+  {
+   "k": "singles.16",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "\"Your match just checked in\""
+  },
+  {
+   "k": "singles.17",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** an alert goes out only when you both said yes and you both turned alerts on."
+  },
+  {
+   "k": "singles.18",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** you'll know when they're here, and nobody gets tracked."
+  },
+  {
+   "k": "singles.19",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Common ground built in"
+  },
+  {
+   "k": "singles.20",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** suggestions lean on the games, trivia and karaoke you both play."
+  },
+  {
+   "k": "singles.21",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** an easy first line: \"rematch at the Felt?\""
+  },
+  {
+   "k": "singles.22",
+   "sec": "singles",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Staff have your back"
+  },
+  {
+   "k": "singles.23",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Feature:** a report button goes straight to the managers on shift."
+  },
+  {
+   "k": "singles.24",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "**Why it matters:** it's a bar with real people watching out, not an anonymous app."
+  },
+  {
+   "k": "singles.25",
+   "sec": "singles",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/logo.webp",
+   "alt": "",
+   "w": null,
+   "h": null
+  },
+  {
+   "k": "singles.26",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "GRAVCAP"
+  },
+  {
+   "k": "singles.27",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Preview"
+  },
+  {
+   "k": "singles.28",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "div",
+   "default": "Singles"
+  },
+  {
+   "k": "singles.29",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Show me in Singles tonight"
+  },
+  {
+   "k": "singles.30",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Only guests checked in right now. You opt in each visit."
+  },
+  {
+   "k": "singles.31",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "[First name]"
+  },
+  {
+   "k": "singles.32",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "small",
+   "default": "Also plays Trivia · Lanes"
+  },
+  {
+   "k": "singles.33",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Yes"
+  },
+  {
+   "k": "singles.34",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "[First name]"
+  },
+  {
+   "k": "singles.35",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "small",
+   "default": "Also plays Card Night"
+  },
+  {
+   "k": "singles.36",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Yes"
+  },
+  {
+   "k": "singles.37",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "[First name]"
+  },
+  {
+   "k": "singles.38",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "small",
+   "default": "Also plays The Felt"
+  },
+  {
+   "k": "singles.39",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Yes"
+  },
+  {
+   "k": "singles.40",
+   "sec": "singles",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "Who's here tonight"
+  },
+  {
+   "k": "singles.41",
+   "sec": "singles",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/logo.webp",
+   "alt": "",
+   "w": null,
+   "h": null
+  },
+  {
+   "k": "singles.42",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "GRAVCAP"
+  },
+  {
+   "k": "singles.43",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Preview"
+  },
+  {
+   "k": "singles.44",
+   "sec": "singles",
+   "type": "text",
+   "label": "Small heading",
+   "tag": "h4",
+   "default": "It's mutual!"
+  },
+  {
+   "k": "singles.45",
+   "sec": "singles",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "You both said yes. Photos are now shared between you two."
+  },
+  {
+   "k": "singles.46",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "div",
+   "default": "Say hi at the bar"
+  },
+  {
+   "k": "singles.47",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "div",
+   "default": "Rematch at The Felt?"
+  },
+  {
+   "k": "singles.48",
+   "sec": "singles",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "A match"
+  },
+  {
+   "k": "singles.49",
+   "sec": "singles",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/logo.webp",
+   "alt": "",
+   "w": null,
+   "h": null
+  },
+  {
+   "k": "singles.50",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "GRAVCAP"
+  },
+  {
+   "k": "singles.51",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Preview"
+  },
+  {
+   "k": "singles.52",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "b",
+   "default": "Your match just checked in"
+  },
+  {
+   "k": "singles.53",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "small",
+   "default": "Only because you both turned alerts on."
+  },
+  {
+   "k": "singles.54",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Match check-in alerts"
+  },
+  {
+   "k": "singles.55",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Show my selfie to approved matches"
+  },
+  {
+   "k": "singles.56",
+   "sec": "singles",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Report a problem to a manager"
+  },
+  {
+   "k": "singles.57",
+   "sec": "singles",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "You're in control"
+  },
+  {
+   "k": "singles.58",
+   "sec": "singles",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "Concept screens. GravCap Singles isn't built yet; features and timing may change. 21+ only."
+  },
+  {
+   "k": "about.1",
+   "sec": "about",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "About"
+  },
+  {
+   "k": "about.2",
+   "sec": "about",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Built on {gravel.}"
+  },
+  {
+   "k": "about.3",
+   "sec": "about",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Oxford, Michigan once called itself the gravel capital of the world, and that stuck. That's where the name comes from, and why so much around here rocks."
+  },
+  {
+   "k": "about.4",
+   "sec": "about",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "GravCap is owned and run by Aaron and Michelle Corneail, who are bringing new energy to a downtown Oxford brewpub: great drinks, a friendly bar and the best screens in town."
+  },
+  {
+   "k": "about.5",
+   "sec": "about",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "[Owners' story, photos and a quote from Aaron and Michelle TBD. Confirm the wording of the ownership change.]"
+  },
+  {
+   "k": "about.6",
+   "sec": "about",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/history.webp",
+   "alt": "An old photograph of a gravel plant",
+   "w": "1200",
+   "h": "702"
+  },
+  {
+   "k": "about.7",
+   "sec": "about",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/postcard.webp",
+   "alt": "A historic postcard of the Detroit Oxford gravel plant in Oxford, Michigan",
+   "w": "736",
+   "h": "484"
+  },
+  {
+   "k": "about.9",
+   "sec": "about",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/flight.webp",
+   "alt": "A flight of four beers on a slate paddle",
+   "w": "800",
+   "h": "600"
+  },
+  {
+   "k": "about.10",
+   "sec": "about",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/patio.webp",
+   "alt": "The sunny street patio",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "about.11",
+   "sec": "about",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/firepit.webp",
+   "alt": "Fire pit and lounge seating outside",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "visit.1",
+   "sec": "visit",
+   "type": "text",
+   "label": "Small label",
+   "tag": "p",
+   "default": "Visit"
+  },
+  {
+   "k": "visit.2",
+   "sec": "visit",
+   "type": "text",
+   "label": "Heading",
+   "tag": "h2",
+   "default": "Come get {rocked.}"
+  },
+  {
+   "k": "visit.3",
+   "sec": "visit",
+   "type": "text",
+   "label": "Address",
+   "tag": "address",
+   "default": "**GravCap Brewing**\n14 N. Washington St\nOxford, MI 48371"
+  },
+  {
+   "k": "visit.4",
+   "sec": "visit",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "Get directions"
+  },
+  {
+   "k": "visit.5",
+   "sec": "visit",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Hours"
+  },
+  {
+   "k": "visit.6",
+   "sec": "visit",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "Mon closed\nTue–Thu 3–10 PM\nFri 2–11:30 PM\nSat 1–11:30 PM\nSun 12–6 PM"
+  },
+  {
+   "k": "visit.7",
+   "sec": "visit",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Phone"
+  },
+  {
+   "k": "visit.8",
+   "sec": "visit",
+   "type": "text",
+   "label": "Button / link",
+   "tag": "a",
+   "default": "(248) 527-4522"
+  },
+  {
+   "k": "visit.9",
+   "sec": "visit",
+   "type": "text",
+   "label": "Label",
+   "tag": "dt",
+   "default": "Parking"
+  },
+  {
+   "k": "visit.10",
+   "sec": "visit",
+   "type": "text",
+   "label": "Detail",
+   "tag": "dd",
+   "default": "Municipal parking lot behind the building"
+  },
+  {
+   "k": "visit.12",
+   "sec": "visit",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/storefront.webp",
+   "alt": "The GravCap Brewing storefront on Washington Street",
+   "w": "1200",
+   "h": "800"
+  },
+  {
+   "k": "visit.13",
+   "sec": "visit",
+   "type": "text",
+   "label": "Subheading",
+   "tag": "h3",
+   "default": "Never miss a night"
+  },
+  {
+   "k": "visit.14",
+   "sec": "visit",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "Events, new taps and app news. No spam."
+  },
+  {
+   "k": "visit.15",
+   "sec": "visit",
+   "type": "text",
+   "label": "Button",
+   "tag": "button",
+   "default": "Sign me up"
+  },
+  {
+   "k": "visit.16",
+   "sec": "visit",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "We'll only use this for events, new taps and app news."
+  },
+  {
+   "k": "page.2",
+   "sec": "page",
+   "type": "img",
+   "label": "Photo",
+   "src": "img/logo.webp",
+   "alt": "GravCap Brewing",
+   "w": "64",
+   "h": "74"
+  },
+  {
+   "k": "page.3",
+   "sec": "page",
+   "type": "text",
+   "label": "Paragraph",
+   "tag": "p",
+   "default": "© GravCap Brewing · 14 N. Washington St, Oxford, MI 48371"
+  },
+  {
+   "k": "page.4",
+   "sec": "page",
+   "type": "text",
+   "label": "Fine print",
+   "tag": "p",
+   "default": "[Social links TBD] · Please drink responsibly. Must be 21+ to drink. [Legal text TBD]"
+  },
+  {
+   "k": "lightbox.1",
+   "sec": "page",
+   "type": "text",
+   "label": "Button",
+   "tag": "button",
+   "default": "×"
+  },
+  {
+   "k": "lightbox.3",
+   "sec": "page",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "On the bar TV"
+  },
+  {
+   "k": "lightbox.4",
+   "sec": "page",
+   "type": "text",
+   "label": "Caption",
+   "tag": "figcaption",
+   "default": "On your phone"
+  },
+  {
+   "k": "lightbox.2",
+   "sec": "page",
+   "type": "text",
+   "label": "Text",
+   "tag": "span",
+   "default": "Recorded from the real game with test players. Muted."
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GravCap Brewing · Oxford, MI · Beer brewed here, games, trivia and events</title>
+<meta name="description" content="GravCap Brewing (Gravel Capital Brewing) in downtown Oxford, Michigan. Beer brewed on our own 7-barrel system, free popcorn, Euchre Tuesdays, Top of the Tap List Wednesdays, Bar Trivia Thursdays and big-screen bar games.">
+<meta name="theme-color" content="#0b1510">
+<meta property="og:title" content="GravCap Brewing · Oxford, MI">
+<meta property="og:description" content="Beer brewed here, free popcorn, weekly game nights and big-screen bar games in downtown Oxford.">
+<meta property="og:image" content="img/storefront.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/oswald.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a data-k="page.1" class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="GravCap Brewing home"><img data-k="nav.1" src="img/logo.webp" alt="" width="40" height="46"><span data-k="nav.2">GravCap</span></a>
+  <nav id="menu" aria-label="Main">
+    <a data-k="nav.3" href="#brewery">Brewery</a><a data-k="nav.4" href="#drinks">Drinks</a><a data-k="nav.5" href="#events">Events</a><a data-k="nav.6" href="#games">Games</a><a data-k="nav.7" href="#rewards">Rewards</a><a data-k="nav.8" href="#singles">Singles</a><a data-k="nav.9" href="#visit">Visit</a>
+  </nav>
+  <a data-k="nav.10" class="btn btn-sm" href="#events">This week</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+<!-- HERO SLIDER -->
+<section data-sec="top" class="hero" id="top" aria-roledescription="carousel" aria-label="What's at GravCap">
+  <div class="slides" id="slides">
+    <article class="slide is-on" role="group" aria-roledescription="slide" aria-label="1 of 5">
+      <div class="slide-media">
+        <!-- Hero video slot: drop vid/hero.mp4 and set data-video="vid/hero.mp4" -->
+        <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" poster="img/bar-wide.webp" data-video=""></video>
+        <img data-k="top.1" src="img/bar-wide.webp" alt="The GravCap bar with the tap wall and beer chalkboards" fetchpriority="high" width="1200" height="800">
+      </div>
+      <div class="slide-in">
+        <p data-k="top.2" class="kicker">Craft beer · wine · cider · seltzer · Rocktails</p>
+        <h1 data-k="top.3">Get <span class="glow">rocked.</span></h1>
+        <p data-k="top.4" class="lead">A rotating tap wall, flights you build yourself, and free movie-theatre popcorn every day we're open. Pull up a stool on Washington Street.</p>
+        <div class="cta"><a data-k="top.5" class="btn" href="#drinks">See what's pouring</a><a data-k="top.6" class="btn btn-ghost" href="#visit">Find us</a></div>
+      </div>
+    </article>
+    <article class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5" aria-hidden="true">
+      <div class="slide-media"><img data-k="top.7" src="img/tanks.webp" alt="Stainless fermentation tanks in the GravCap brewhouse" loading="lazy" width="1200" height="800"></div>
+      <div class="slide-in">
+        <p data-k="top.8" class="kicker">Brewed on site · 7-barrel brewhouse</p>
+        <h2 data-k="top.9" class="h1">Brewed <span class="glow">right here.</span></h2>
+        <p data-k="top.10" class="lead">Our beer is brewed in the tanks behind the glass, not trucked in. Fresh, local and made in downtown Oxford.</p>
+        <div class="cta"><a data-k="top.11" class="btn" href="#brewery">Tour the brewery</a></div>
+      </div>
+    </article>
+    <article class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5" aria-hidden="true">
+      <div class="slide-media"><img data-k="top.12" src="img/games/saloon.webp" alt="GravCap Saloon blackjack on the bar TV with the dealer dog" loading="lazy" width="1280" height="720"></div>
+      <div class="slide-in">
+        <p data-k="top.13" class="kicker">Seven big-screen games · free to play</p>
+        <h2 data-k="top.14" class="h1">Your phone is <span class="glow">the controller.</span></h2>
+        <p data-k="top.15" class="lead">Scan the QR code on any TV and you're in: bowling, go-karts, blackjack with a dog dealer, pool and more. No app, no money on the line.</p>
+        <div class="cta"><a data-k="top.16" class="btn" href="#games">Watch them play</a></div>
+      </div>
+    </article>
+    <article class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5" aria-hidden="true">
+      <div class="slide-media"><img data-k="top.17" src="img/aerial.webp" alt="Downtown Oxford, Michigan from above" loading="lazy" width="1200" height="900"></div>
+      <div class="slide-in">
+        <p data-k="top.18" class="kicker">Tuesday · Wednesday · Thursday · 7 PM</p>
+        <h2 data-k="top.19" class="h1">Same nights. <span class="glow">Same crew.</span></h2>
+        <p data-k="top.20" class="lead">Euchre Tuesdays, Top of the Tap List Wednesdays and Bar Trivia Thursdays keep rolling through the change in ownership. Bring your team back.</p>
+        <div class="cta"><a data-k="top.21" class="btn" href="#events">See the lineup</a></div>
+      </div>
+    </article>
+    <article class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5" aria-hidden="true">
+      <div class="slide-media"><img data-k="top.22" src="img/flight.webp" alt="A flight of four beers on a wooden paddle" loading="lazy" width="1600" height="1200"></div>
+      <div class="slide-in">
+        <p data-k="top.23" class="kicker">GravCap Rewards · 1 point per $1</p>
+        <h2 data-k="top.24" class="h1">Drink local. <span class="glow">Earn local.</span></h2>
+        <p data-k="top.25" class="lead">Every dollar on your bill earns a point toward fries, a burger, a GravCap tee or 20 wings. Your phone number is your card.</p>
+        <div class="cta"><a data-k="top.26" class="btn" href="#rewards">How rewards work</a></div>
+      </div>
+    </article>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="hero-ui">
+    <button class="arrow prev" id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="dots" id="dots" role="tablist" aria-label="Choose a slide"></div>
+    <button class="arrow next" id="next" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="pause" id="pause" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M7 5l12 7-12 7z"/></svg></button>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</section>
+
+<div data-sec="marquee" class="marquee" aria-hidden="true"><div class="track">
+  <span data-k="marquee.1">Brewed in Oxford</span><span data-k="marquee.2">★</span><span data-k="marquee.3">Free popcorn every day</span><span data-k="marquee.4">★</span><span data-k="marquee.5">Euchre Tuesdays</span><span data-k="marquee.6">★</span><span data-k="marquee.7">Top of the Tap List Wednesdays</span><span data-k="marquee.8">★</span><span data-k="marquee.9">Bar Trivia Thursdays</span><span data-k="marquee.10">★</span><span data-k="marquee.11">Food is coming!</span><span data-k="marquee.12">★</span>
+  <span data-k="marquee.1">Brewed in Oxford</span><span data-k="marquee.2">★</span><span data-k="marquee.3">Free popcorn every day</span><span data-k="marquee.4">★</span><span data-k="marquee.5">Euchre Tuesdays</span><span data-k="marquee.6">★</span><span data-k="marquee.7">Top of the Tap List Wednesdays</span><span data-k="marquee.8">★</span><span data-k="marquee.9">Bar Trivia Thursdays</span><span data-k="marquee.10">★</span><span data-k="marquee.11">Food is coming!</span><span data-k="marquee.12">★</span>
+</div></div>
+
+<section data-sec="highlights" class="strip wrap">
+  <div class="pill food-soon reveal">
+    <b data-k="highlights.1">Food is coming!</b>
+    <span data-k="highlights.2">A new kitchen menu is on the way.</span>
+    <div class="food-shots">
+      <figure>
+        <img data-k="highlights.3" src="img/food/smash-burger.webp" alt="A pub smash burger with melted cheese, tomato and lettuce on a wooden board" width="900" height="675" loading="lazy">
+        <figcaption data-k="highlights.4">Pub Smash Burger</figcaption>
+      </figure>
+      <figure>
+        <img data-k="highlights.5" src="img/food/pretzel.webp" alt="A soft salted pretzel with beer cheese and dips on a bar" width="900" height="675" loading="lazy">
+        <figcaption data-k="highlights.6">Soft Pretzel &amp; Beer Cheese</figcaption>
+      </figure>
+      <figure>
+        <img data-k="highlights.7" src="img/food/wings.webp" alt="Glazed chicken wings on a dark plate" width="900" height="675" loading="lazy">
+        <figcaption data-k="highlights.8">Wings</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="pill reveal"><b data-k="highlights.9">Free popcorn</b><span data-k="highlights.10">Movie-theatre pop, all day, every day we're open.</span></div>
+  <div class="pill reveal"><b data-k="highlights.11">Big-screen games</b><span data-k="highlights.12">Bowl, race, deal and shoot from your phone. Just scan the QR code.</span></div>
+</section>
+
+<section data-sec="commercial" class="sec ad" id="commercial" aria-label="GravCap commercial">
+  <div class="wrap">
+    <div class="ad-spot">
+      <video id="adVideo" muted loop playsinline autoplay preload="metadata" poster="img/commercial.webp" src="vid/commercial.mp4"></video>
+      <button type="button" class="ad-snd" id="adSnd" aria-pressed="false" aria-label="Unmute the commercial">
+        <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6L7 10H4z"/><path d="M16 9.5L20.5 14M20.5 9.5L16 14"/></svg>
+        <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6L7 10H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M18.7 6.3a8 8 0 0 1 0 11.4"/></svg>
+        <span data-k="commercial.1">Unmute</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- BREWERY -->
+<section data-sec="brewery" class="sec brewery" id="brewery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p data-k="brewery.1" class="kicker">The brewery</p>
+      <h2 data-k="brewery.2">Seven barrels. <span class="glow">Twelve tanks.</span> One block of Washington Street.</h2>
+      <p data-k="brewery.3" class="narrow">GravCap isn't a bar that buys beer. It's a working brewery with the brewhouse right behind the glass. Here's what's back there and how a batch gets from grain to glass.</p>
+    </div>
+
+    <div class="stats reveal">
+      <div><b data-k="brewery.4" data-count="7">7</b><span data-k="brewery.5">barrel brewhouse</span></div>
+      <div><b data-k="brewery.6" data-count="217">217</b><span data-k="brewery.7">gallons per batch</span></div>
+      <div><b data-k="brewery.8" data-count="6">6</b><span data-k="brewery.9">fermentation tanks</span></div>
+      <div><b data-k="brewery.10" data-count="3">3</b><span data-k="brewery.11">brite tanks for carbonating</span></div>
+    </div>
+
+    <div class="brew-split">
+      <figure class="photo tilt reveal"><img data-k="brewery.12" src="img/brewhouse.webp" alt="The brewhouse seen through the hallway window, lit purple" loading="lazy" width="1200" height="800"><figcaption data-k="brewery.13" class="tag">The brewhouse window</figcaption></figure>
+      <div class="kit reveal">
+        <h3 data-k="brewery.14">The kit</h3>
+        <dl>
+          <div><dt data-k="brewery.15">Brewhouse</dt><dd data-k="brewery.16">A 7-barrel system. One US barrel is 31 gallons, so a full batch is about 217 gallons of beer.</dd></div>
+          <div><dt data-k="brewery.17">Hot side</dt><dd data-k="brewery.18">3 brewing vessels, including the mash tun and the boil kettle.</dd></div>
+          <div><dt data-k="brewery.19">Fermentation</dt><dd data-k="brewery.20">6 fermentation tanks, so several beers can be working at once.</dd></div>
+          <div><dt data-k="brewery.21">Brite tanks</dt><dd data-k="brewery.22">3 brite tanks, where finished beer is chilled, clarified and carbonated before it's kegged.</dd></div>
+          <div><dt data-k="brewery.23">Installed</dt><dd data-k="brewery.24">November 2016, in this building.</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <h3 data-k="brewery.25" class="sub reveal">Grain to glass</h3>
+    <ol class="process">
+      <li class="reveal"><span data-k="brewery.26" class="n">01</span><h4 data-k="brewery.27">Mash</h4><p data-k="brewery.28">Crushed malt soaks in hot water in the mash tun. The heat turns the grain's starches into sugar, and the sweet liquid, called wort, is drained off.</p></li>
+      <li class="reveal"><span data-k="brewery.29" class="n">02</span><h4 data-k="brewery.30">Boil</h4><p data-k="brewery.31">The wort rolls into the boil kettle. Hops go in along the way, early for bitterness and later for aroma.</p></li>
+      <li class="reveal"><span data-k="brewery.32" class="n">03</span><h4 data-k="brewery.33">Chill</h4><p data-k="brewery.34">Hot wort runs through a heat exchanger, which drops it to yeast-friendly temperature on its way into a fermenter.</p></li>
+      <li class="reveal"><span data-k="brewery.35" class="n">04</span><h4 data-k="brewery.36">Ferment</h4><p data-k="brewery.37">Yeast goes to work in one of the six fermenters, turning sugar into alcohol and CO₂ and building the beer's flavor.</p></li>
+      <li class="reveal"><span data-k="brewery.38" class="n">05</span><h4 data-k="brewery.39">Crash &amp; carbonate</h4><p data-k="brewery.40">The beer is cold-crashed so the yeast drops out, then moved to a brite tank to clear up and pick up its fizz.</p></li>
+      <li class="reveal"><span data-k="brewery.41" class="n">06</span><h4 data-k="brewery.42">Keg &amp; pour</h4><p data-k="brewery.43">Into kegs, onto the tap wall, into your flight. Cans and growlers go home with you.</p></li>
+    </ol>
+    <p data-k="brewery.44" class="fine reveal">The equipment also makes GravCap's in-house wine and cider. Process overview based on gravcapbrewing.com's "About the brewing process" page and standard brewing practice.</p>
+
+    <div class="gallery">
+      <figure class="photo reveal"><img data-k="brewery.45" src="img/tanks.webp" alt="Fermentation tanks lined up in the brewhouse" loading="lazy" width="1200" height="800"></figure>
+      <figure class="photo reveal"><img data-k="brewery.46" src="img/taps-wall.webp" alt="Chrome tap handles along the tap wall" loading="lazy" width="1200" height="800"></figure>
+      <figure class="photo reveal"><img data-k="brewery.47" src="img/growler.webp" alt="A GravCap growler on a patio table" loading="lazy" width="700" height="716"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DRINKS -->
+<section data-sec="drinks" class="sec dark" id="drinks">
+  <div class="wrap split">
+    <div class="reveal">
+      <p data-k="drinks.1" class="kicker">Drinks &amp; menu</p>
+      <h2 data-k="drinks.2">Rocks in the glass,<br><span class="glow">not in the beer.</span></h2>
+      <p data-k="drinks.3">A rotating lineup of craft beer, wine, cider, seltzer and Rocktails, poured at a 60-foot bar. Can't pick? Ask for a flight and taste your way down the wall.</p>
+      <ul class="ticks">
+        <li data-k="drinks.4">Rotating taps, always changing</li>
+        <li data-k="drinks.5">Flights: mix and match anything you want to try</li>
+        <li data-k="drinks.6">Cans and growlers to go. Just ask the bartender</li>
+        <li data-k="drinks.7">Wine, cider, seltzer, Rocktails and soft drinks</li>
+      </ul>
+      <p data-k="drinks.8" class="fine">Drink categories come from GravCap's current public listing. [Confirm for new ownership]</p>
+    </div>
+    <div class="photo tilt reveal"><img data-k="drinks.9" src="img/taps-bar.webp" alt="Tap handles above the bar top" loading="lazy" width="1200" height="800"><span data-k="drinks.10" class="tag">The tap wall</span></div>
+  </div>
+  <div class="wrap">
+    <div class="menu reveal">
+      <div class="menu-head"><h3 data-k="drinks.11">The board</h3><span data-k="drinks.12" class="chip">SAMPLE MENU · not final</span></div>
+      <p data-k="drinks.13" class="fine">These items are sample data from our back-office system, not the real menu. Real beers, food and prices go here once they're confirmed. [Real tap list TBD] [Real food menu TBD]</p>
+      <div class="menu-grid">
+        <div><h4 data-k="drinks.14">On draft</h4><ul><li data-k="drinks.15">House IPA</li><li data-k="drinks.16">Gravel Pils</li><li data-k="drinks.17">Oxford Stout</li><li data-k="drinks.18">Beer Flight</li></ul></div>
+        <div><h4 data-k="drinks.19">Starters &amp; sides</h4><ul><li data-k="drinks.20">Soft Pretzel &amp; Beer Cheese</li><li data-k="drinks.21">Wings</li><li data-k="drinks.22">Caesar Salad</li><li data-k="drinks.23">Basket of Fries</li></ul></div>
+        <div><h4 data-k="drinks.24">Burgers &amp; sandwiches</h4><ul><li data-k="drinks.25">Pub Smash Burger</li><li data-k="drinks.26">Crispy Chicken Sandwich</li><li data-k="drinks.27">Reuben</li><li data-k="drinks.28">Club Sandwich</li></ul></div>
+        <div><h4 data-k="drinks.29">Cocktails &amp; wine</h4><ul><li data-k="drinks.30">Oak &amp; Gravel Old Fashioned</li><li data-k="drinks.31">House Margarita</li><li data-k="drinks.32">House Cabernet</li><li data-k="drinks.33">House Chardonnay</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section data-sec="events" class="sec" id="events">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p data-k="events.1" class="kicker">Events &amp; tickets</p>
+      <h2 data-k="events.2">The nights you know <span class="glow">aren't going anywhere.</span></h2>
+      <p data-k="events.3" class="narrow">New owners, same weekly lineup. The game nights regulars have built their week around keep running through the change in ownership, every week at 7 PM.</p>
+    </div>
+    <div class="weekly" data-feed="weekly">
+      <article class="night reveal">
+        <span data-k="events.4" class="day">Tue</span>
+        <div><h3 data-k="events.5">Euchre Tuesdays</h3><p data-k="events.6" class="when">Every Tuesday · 7–10 PM</p><p data-k="events.7">$10 buy-in. No partner needed. Show up, get dealt in.</p><p data-k="events.8" class="since">A GravCap Tuesday since 2019</p></div>
+      </article>
+      <article class="night reveal">
+        <span data-k="events.9" class="day">Wed</span>
+        <div><h3 data-k="events.10">Top of the Tap List</h3><p data-k="events.11" class="when">Every Wednesday · 7–10 PM</p><p data-k="events.12">Survey-style trivia, similar to Opinion Nation, with the same energy and fun. Guess the most popular answers — the first team to name one claims it.</p></div>
+      </article>
+      <article class="night reveal">
+        <span data-k="events.13" class="day">Thu</span>
+        <div><h3 data-k="events.14">Bar Trivia</h3><p data-k="events.15" class="when">Every Thursday · 7–10 PM</p><p data-k="events.16">Grab a team, name it something clever, play for bragging rights. Free to play.</p><p data-k="events.17" class="since">A Thursday tradition since 2019</p></div>
+      </article>
+    </div>
+
+    <div class="upcoming reveal" data-feed="upcoming">
+      <h3 data-k="events.18">Coming up</h3>
+      <ul>
+        <li><time data-k="events.19" datetime="2026-12-12T13:00">Sat · Dec 12 · 1 PM</time><b data-k="events.20">Cookie Decorating</b></li>
+        <li><time data-k="events.21" datetime="2026-12-18T17:00">Fri · Dec 18 · 5 PM</time><b data-k="events.22">Cookie decorating with Rollin Dough Cookie Co.</b></li>
+        <li><time data-k="events.23" datetime="2026-12-20T12:00">Sun · Dec 20 · 12 PM</time><b data-k="events.24">Blankets &amp; Brews</b></li>
+        <li><time data-k="events.25" datetime="2027-01-03T12:00">Sun · Jan 3 · 12 PM</time><b data-k="events.26">Blankets &amp; Brews</b></li>
+      </ul>
+    </div>
+
+    <div class="regulars reveal">
+      <h3 data-k="events.27">Regulars on the calendar</h3>
+      <p data-k="events.28" class="fine">Acts and nights that come back to GravCap through the year. Watch for dates.</p>
+      <ul class="tags">
+        <li data-k="events.29">Dueling Pianos</li><li data-k="events.30">Music Bingo</li><li data-k="events.31">Karaoke / Open Mic Night</li><li data-k="events.32">In Harmony's Way</li><li data-k="events.33">Indigo Moon</li><li data-k="events.34">John Finan</li><li data-k="events.35">Off the Cuff</li><li data-k="events.36">AJ Kish</li><li data-k="events.37">Hunter House Food Truck</li><li data-k="events.38">Kairo's Pizza</li>
+      </ul>
+    </div>
+    <div class="ticketbar reveal"><div><b data-k="events.39">Tickets</b><span data-k="events.40">Live shows and classes sell through Square. [Ticket link TBD]</span></div><a data-k="events.41" class="btn btn-ghost" href="#visit">Get event news</a></div>
+    <p data-feed="events-note" data-k="events.42" class="fine reveal">Snapshot of the GravCap events calendar in our back office, Dec 3, 2026. Dates can change.</p>
+  </div>
+</section>
+
+<!-- GAMES -->
+<section data-sec="games" class="sec dark" id="games">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p data-k="games.1" class="kicker">Games on the big screens</p>
+      <h2 data-k="games.2">Your phone is the <span class="glow">controller.</span></h2>
+      <p data-k="games.3" class="narrow">Every game runs on the bar TVs and plays from your phone's browser. Scan the QR code on the screen, type a name, snap a selfie if you want, and you're in. Free play only. Tap a game to watch it in action.</p>
+    </div>
+
+    <div class="dealer reveal">
+      <div class="dealer-video" data-clips="vid/dealer-idle-cards.mp4,vid/dealer-idle-saloon.mp4,vid/dealer-idle-kart.mp4">
+        <video class="is-on" muted playsinline autoplay preload="metadata" poster="img/dog.webp" aria-hidden="true"></video>
+        <video muted playsinline preload="metadata" aria-hidden="true"></video>
+      </div>
+
+      <div>
+        <h3 data-k="games.4">Meet the dealer.</h3>
+        <p data-k="games.5">He's got a bow tie, tiny glasses and zero mercy. He deals blackjack at the GravCap Saloon, hosts card nights and has opinions about your bet.</p>
+        <p data-k="games.6" class="fine">Free play only. Nothing to win but glory.</p>
+      </div>
+    </div>
+
+    <div class="games" id="gameGrid">
+      <article class="game reveal">
+        <button class="g-play" data-clip="lanes" aria-label="Watch GravCap Lanes in action"><img data-k="games.7" src="img/games/lanes.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.8">GravCap Lanes</h3><p data-k="games.9" class="g-what">Whole-bar bowling. Up to 24 people bowl at once, everyone on their own lane.</p><p data-k="games.10"><b>How:</b> turn your phone to aim, or slide a finger along the lane, then roll.</p><p data-k="games.11"><b>Why it's fun:</b> the whole bar bowls the same frame, and the board updates live.</p></div>
+      </article>
+      <article class="game reveal">
+        <button class="g-play" data-clip="gp" aria-label="Watch Grand Prix in action"><img data-k="games.12" src="img/games/gp.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.13">Grand Prix</h3><p data-k="games.14" class="g-what">Go-kart racing for up to 24 karts on one track.</p><p data-k="games.15"><b>How:</b> tilt your phone to steer, or use the touch zones.</p><p data-k="games.16"><b>Why it's fun:</b> the GravCap dog reacts on screen to the start, the lead and the crashes.</p></div>
+      </article>
+      <article class="game reveal">
+        <button class="g-play" data-clip="shoot" aria-label="Watch Fair Shot in action"><img data-k="games.17" src="img/games/shoot.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.18">Fair Shot</h3><p data-k="games.19" class="g-what">A carnival shooting gallery on the big screen.</p><p data-k="games.20"><b>How:</b> point your phone at the TV or drag to aim, then tap FIRE.</p><p data-k="games.21"><b>Why it's fun:</b> a new scene rolls by every 10 seconds, and your selfie is on screen when you aim.</p></div>
+      </article>
+      <article class="game reveal">
+        <button class="g-play" data-clip="saloon" aria-label="Watch GravCap Saloon in action"><img data-k="games.22" src="img/games/saloon.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.23">GravCap Saloon</h3><p data-k="games.24" class="g-what">Blackjack against the dealer dog, with the whole room at one table.</p><p data-k="games.25"><b>How:</b> place a free-play bet, then tap Hit, Stand or Double.</p><p data-k="games.26"><b>Why it's fun:</b> the dog reacts to the big wins and tough breaks, and nobody loses real money.</p></div>
+      </article>
+      <article class="game reveal">
+        <button class="g-play" data-clip="felt" aria-label="Watch 8-Ball The Felt in action"><img data-k="games.27" src="img/games/felt.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.28">8-Ball: The Felt</h3><p data-k="games.29" class="g-what">Head-to-head pool, with a dozen tables running at once on the TV.</p><p data-k="games.30"><b>How:</b> drag to aim, pull back on the pad and let go to shoot.</p><p data-k="games.31"><b>Why it's fun:</b> real ball physics, and a dozen racks going at once.</p></div>
+      </article>
+      <article class="game reveal">
+        <button class="g-play" data-clip="cards" aria-label="Watch Card Night in action"><img data-k="games.32" src="img/games/cards.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.33">Card Night</h3><p data-k="games.34" class="g-what">Hold'em, Euchre, Spades or Rummy for up to 24 players.</p><p data-k="games.35"><b>How:</b> your cards stay private on your phone. Tap to play them.</p><p data-k="games.36"><b>Why it's fun:</b> heat winners advance to the six-seat Gravel Capital Final Table.</p></div>
+      </article>
+      <article class="game reveal">
+        <button class="g-play" data-clip="trivia" aria-label="Watch Quickfire Trivia in action"><img data-k="games.37" src="img/games/trivia.webp" alt="" loading="lazy" width="1280" height="720"><span class="playbtn" aria-hidden="true"></span></button>
+        <div class="g-body"><h3 data-k="games.38">Quickfire Trivia</h3><p data-k="games.39" class="g-what">Rapid rounds on the TV, from sports and beer to "around here."</p><p data-k="games.40"><b>How:</b> read the question on the screen, tap your answer on your phone.</p><p data-k="games.41"><b>Why it's fun:</b> it runs on the bar TV whenever another game isn't on, so you can jump in anytime.</p></div>
+      </article>
+      <article class="game howto reveal">
+        <div class="g-body">
+          <h3 data-k="games.42">How to jump in</h3>
+          <ol><li data-k="games.43"><b>Scan</b> the QR code on any TV.</li><li data-k="games.44"><b>Name</b> yourself and add a selfie if you like. It follows you to every GravCap game.</li><li data-k="games.45"><b>Play.</b> No download, no account, no money.</li></ol>
+          <div class="phones-mini"><img data-k="games.46" src="img/games/phone-cards.webp" alt="Card Night on a phone" loading="lazy" width="300" height="650"><img data-k="games.47" src="img/games/phone-lanes.webp" alt="Bowling aim screen on a phone" loading="lazy" width="300" height="650"></div>
+        </div>
+      </article>
+    </div>
+    <p data-k="games.48" class="fine reveal">Clips and screens are recorded from our real game builds with test players; player names are test names.</p>
+  </div>
+</section>
+
+<!-- REWARDS -->
+<section data-sec="rewards" class="sec rewards" id="rewards">
+  <div class="wrap">
+    <div class="rw-hero reveal">
+      <div>
+        <p data-k="rewards.1" class="kicker">GravCap Rewards</p>
+        <h2 data-k="rewards.2">Every dollar <span class="glow">counts.</span></h2>
+        <p data-k="rewards.3" class="lead-sm">Earn <b>1 point for every $1</b> on your bill, before tax and tip. Points turn into food and GravCap gear. No card to carry and nothing to download. Your phone number is your account.</p>
+        <a data-k="rewards.4" class="btn" href="#visit">Join on your next visit</a>
+      </div>
+      <div class="rw-phone" aria-hidden="true">
+        <div class="pf"><div class="pf-top"><img data-k="rewards.5" src="img/logo.webp" alt=""><b data-k="rewards.6">GRAVCAP</b></div>
+          <div class="pf-pts"><small data-k="rewards.7">Your points</small><b data-k="rewards.8">[0]</b><span data-k="rewards.9">points</span><div class="pf-bar"><i style="width:35%"></i></div><em data-k="rewards.10">Sample progress toward your next reward</em></div>
+          <div class="pf-card"><div class="pf-row gold"><b data-k="rewards.11">150</b><span data-k="rewards.12">Fries + a soft drink</span><i>Get it</i></div><div class="pf-row"><b data-k="rewards.13">200</b><span data-k="rewards.14">Burger or sandwich</span></div><div class="pf-row"><b data-k="rewards.15">350</b><span data-k="rewards.16">GravCap T-shirt</span></div></div>
+        </div>
+        <span data-k="rewards.17" class="preview">Sample screen</span>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li class="reveal"><span data-k="rewards.18">1</span><h3 data-k="rewards.19">Join in your browser</h3><p data-k="rewards.20">Open the GravCap app from the QR code at the bar. Phone number, first name, selfie. Done.</p></li>
+      <li class="reveal"><span data-k="rewards.21">2</span><h3 data-k="rewards.22">Check in &amp; pay</h3><p data-k="rewards.23">Scan the code on your table. When your bill is paid, the points land on your account.</p></li>
+      <li class="reveal"><span data-k="rewards.24">3</span><h3 data-k="rewards.25">Cash in</h3><p data-k="rewards.26">Pick a reward in the app, show the code to your server, and it comes off your tab.</p></li>
+    </ol>
+
+    <div class="ladder reveal" aria-label="Rewards ladder">
+      <h3 data-k="rewards.27">The ladder</h3>
+      <ol>
+        <li style="--w:25%"><b data-k="rewards.28">100</b><span data-k="rewards.29">$10 Uber ride credit <em>coming to the app</em></span></li>
+        <li style="--w:37.5%"><b data-k="rewards.30">150</b><span data-k="rewards.31">Fries + a soft drink</span></li>
+        <li style="--w:50%"><b data-k="rewards.32">200</b><span data-k="rewards.33">Burger or sandwich</span></li>
+        <li style="--w:87.5%"><b data-k="rewards.34">350</b><span data-k="rewards.35">GravCap T-shirt</span></li>
+        <li style="--w:100%"><b data-k="rewards.36">400</b><span data-k="rewards.37">20 wings</span></li>
+      </ol>
+      <p data-k="rewards.38" class="fine">Rungs are our current plan and can change. Points start once table check-in opens. [Launch date TBD]</p>
+    </div>
+
+    <div class="perks">
+      <div class="reveal"><h3 data-k="rewards.39">Table service</h3><p data-k="rewards.40">Refill. Call my server. Ready for check. One tap from your table, no waving.</p></div>
+      <div class="reveal"><h3 data-k="rewards.41">Your profile</h3><p data-k="rewards.42">Sign up once and we remember you, your points and your selfie for the games.</p></div>
+      <div class="reveal"><h3 data-k="rewards.43">Rewards ready</h3><p data-k="rewards.44">When you have a reward waiting, your server sees it, so you never forget to cash in.</p></div>
+    </div>
+
+    <h3 data-k="rewards.45" class="sub reveal">Coming to the GravCap app</h3>
+    <div class="soon">
+      <article class="card tease reveal"><span data-k="rewards.46" class="phase">Next</span><h3 data-k="rewards.47">Scan &amp; Win at your table</h3><p data-k="rewards.48">Check in at your table and play a quick scan-to-win game while you wait for your next round.</p></article>
+      <article class="card tease reveal"><span data-k="rewards.49" class="phase">Next</span><h3 data-k="rewards.50">GravCap on Facebook Live</h3><p data-k="rewards.51">Our Facebook Live streams tie right into the app, so the bar and your phone play together. [Details TBD]</p></article>
+      <article class="card tease reveal"><span data-k="rewards.52" class="phase">Then</span><h3 data-k="rewards.53">The GravCap shop</h3><p data-k="rewards.54">GravCap apparel for pickup or shipping, plus digital and physical gift cards, paid through Square.</p></article>
+    </div>
+    <p data-k="rewards.55" class="fine reveal">Order and dates aren't set. These are planned features, and what's finally released may differ.</p>
+  </div>
+</section>
+
+<!-- SINGLES -->
+<section data-sec="singles" class="sec singles" id="singles">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">GravCap Singles <span data-k="singles.1" class="chip">Preview</span></p>
+      <h2 data-k="singles.2">Meet someone <span class="glow">who's actually here.</span></h2>
+      <p data-k="singles.3" class="narrow">No endless swiping through people three towns away. GravCap Singles only shows people checked in at GravCap right now, and nobody sees your photo until you say so.</p>
+    </div>
+    <div class="sg-grid">
+      <div class="sg-fabs">
+        <article class="fab reveal"><h3 data-k="singles.4">Opt in, every visit</h3><p data-k="singles.5"><b>Feature:</b> Singles is off until you switch it on, and you opt in fresh each visit.</p><p data-k="singles.6"><b>Why it matters:</b> you're never "on the market" by accident.</p></article>
+        <article class="fab reveal"><h3 data-k="singles.7">Only people in the room</h3><p data-k="singles.8"><b>Feature:</b> you only see guests who are checked in at GravCap right now.</p><p data-k="singles.9"><b>Why it matters:</b> a match means you can say hi tonight, not text for three weeks.</p></article>
+        <article class="fab reveal"><h3 data-k="singles.10">Your selfie stays private</h3><p data-k="singles.11"><b>Feature:</b> others see your first name and a blurred placeholder. Your photo shows only to people you approve.</p><p data-k="singles.12"><b>Why it matters:</b> you decide who sees you.</p></article>
+        <article class="fab reveal"><h3 data-k="singles.13">It's mutual or it's nothing</h3><p data-k="singles.14"><b>Feature:</b> a match only happens when both of you say yes. A no quietly hides you from each other.</p><p data-k="singles.15"><b>Why it matters:</b> no awkward one-way interest.</p></article>
+        <article class="fab reveal"><h3 data-k="singles.16">"Your match just checked in"</h3><p data-k="singles.17"><b>Feature:</b> an alert goes out only when you both said yes and you both turned alerts on.</p><p data-k="singles.18"><b>Why it matters:</b> you'll know when they're here, and nobody gets tracked.</p></article>
+        <article class="fab reveal"><h3 data-k="singles.19">Common ground built in</h3><p data-k="singles.20"><b>Feature:</b> suggestions lean on the games, trivia and karaoke you both play.</p><p data-k="singles.21"><b>Why it matters:</b> an easy first line: "rematch at the Felt?"</p></article>
+        <article class="fab reveal"><h3 data-k="singles.22">Staff have your back</h3><p data-k="singles.23"><b>Feature:</b> a report button goes straight to the managers on shift.</p><p data-k="singles.24"><b>Why it matters:</b> it's a bar with real people watching out, not an anonymous app.</p></article>
+      </div>
+      <div class="sg-phones reveal" aria-label="Preview screens of GravCap Singles">
+        <figure class="pf sg">
+          <div class="pf-top"><img data-k="singles.25" src="img/logo.webp" alt=""><b data-k="singles.26">GRAVCAP</b><span data-k="singles.27" class="pv">Preview</span></div>
+          <div data-k="singles.28" class="sg-h">Singles</div>
+          <div class="sg-toggle"><span data-k="singles.29">Show me in Singles tonight</span><i class="sw on"></i></div>
+          <p data-k="singles.30" class="sg-m">Only guests checked in right now. You opt in each visit.</p>
+          <div class="sg-list">
+            <div class="sg-p"><i class="blur a"></i><div><b data-k="singles.31">[First name]</b><small data-k="singles.32">Also plays Trivia · Lanes</small></div><span data-k="singles.33" class="yes">Yes</span></div>
+            <div class="sg-p"><i class="blur b"></i><div><b data-k="singles.34">[First name]</b><small data-k="singles.35">Also plays Card Night</small></div><span data-k="singles.36" class="yes">Yes</span></div>
+            <div class="sg-p"><i class="blur c"></i><div><b data-k="singles.37">[First name]</b><small data-k="singles.38">Also plays The Felt</small></div><span data-k="singles.39" class="yes">Yes</span></div>
+          </div>
+          <figcaption data-k="singles.40">Who's here tonight</figcaption>
+        </figure>
+        <figure class="pf sg mid">
+          <div class="pf-top"><img data-k="singles.41" src="img/logo.webp" alt=""><b data-k="singles.42">GRAVCAP</b><span data-k="singles.43" class="pv">Preview</span></div>
+          <div class="sg-match"><div class="sg-av"><i class="blur a"></i><i class="blur b"></i></div><h4 data-k="singles.44">It's mutual!</h4><p data-k="singles.45">You both said yes. Photos are now shared between you two.</p>
+            <div data-k="singles.46" class="sg-btn gold">Say hi at the bar</div><div data-k="singles.47" class="sg-btn">Rematch at The Felt?</div></div>
+          <figcaption data-k="singles.48">A match</figcaption>
+        </figure>
+        <figure class="pf sg">
+          <div class="pf-top"><img data-k="singles.49" src="img/logo.webp" alt=""><b data-k="singles.50">GRAVCAP</b><span data-k="singles.51" class="pv">Preview</span></div>
+          <div class="sg-alert"><b data-k="singles.52">Your match just checked in</b><small data-k="singles.53">Only because you both turned alerts on.</small></div>
+          <div class="sg-set"><div><span data-k="singles.54">Match check-in alerts</span><i class="sw on"></i></div><div><span data-k="singles.55">Show my selfie to approved matches</span><i class="sw on"></i></div><div><span data-k="singles.56">Report a problem to a manager</span><i class="go">›</i></div></div>
+          <figcaption data-k="singles.57">You're in control</figcaption>
+        </figure>
+      </div>
+    </div>
+    <p data-k="singles.58" class="fine reveal">Concept screens. GravCap Singles isn't built yet; features and timing may change. 21+ only.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section data-sec="about" class="sec dark" id="about">
+  <div class="wrap split">
+    <div class="reveal">
+      <p data-k="about.1" class="kicker">About</p>
+      <h2 data-k="about.2">Built on <span class="glow">gravel.</span></h2>
+      <p data-k="about.3">Oxford, Michigan once called itself the gravel capital of the world, and that stuck. That's where the name comes from, and why so much around here rocks.</p>
+      <p data-k="about.4">GravCap is owned and run by Aaron and Michelle Corneail, who are bringing new energy to a downtown Oxford brewpub: great drinks, a friendly bar and the best screens in town.</p>
+      <p data-k="about.5" class="fine">[Owners' story, photos and a quote from Aaron and Michelle TBD. Confirm the wording of the ownership change.]</p>
+    </div>
+    <div class="stack reveal"><img data-k="about.6" class="photo" src="img/history.webp" alt="An old photograph of a gravel plant" loading="lazy" width="1200" height="702"><img data-k="about.7" class="photo" src="img/postcard.webp" alt="A historic postcard of the Detroit Oxford gravel plant in Oxford, Michigan" loading="lazy" width="736" height="484"></div>
+  </div>
+  <div class="wrap gallery wide">
+    <figure class="photo reveal"><img data-k="about.9" src="img/flight.webp" alt="A flight of four beers on a slate paddle" loading="lazy" width="800" height="600"></figure>
+    <figure class="photo reveal"><img data-k="about.10" src="img/patio.webp" alt="The sunny street patio" loading="lazy" width="1200" height="800"></figure>
+    <figure class="photo reveal"><img data-k="about.11" src="img/firepit.webp" alt="Fire pit and lounge seating outside" loading="lazy" width="1200" height="800"></figure>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section data-sec="visit" class="sec" id="visit">
+  <div class="wrap split">
+    <div class="reveal">
+      <p data-k="visit.1" class="kicker">Visit</p>
+      <h2 data-k="visit.2">Come get <span class="glow">rocked.</span></h2>
+      <address data-k="visit.3"><b>GravCap Brewing</b><br>14 N. Washington St<br>Oxford, MI 48371</address>
+      <p><a data-k="visit.4" class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=14+N+Washington+St+Oxford+MI+48371" rel="noopener">Get directions</a></p>
+      <dl class="hours">
+        <div><dt data-k="visit.5">Hours</dt><dd data-k="visit.6">Mon closed<br>Tue–Thu 3–10 PM<br>Fri 2–11:30 PM<br>Sat 1–11:30 PM<br>Sun 12–6 PM</dd></div>
+        <div><dt data-k="visit.7">Phone</dt><dd><a data-k="visit.8" href="tel:+12485274522">(248) 527-4522</a></dd></div>
+        <div><dt data-k="visit.9">Parking</dt><dd data-k="visit.10">Municipal parking lot behind the building</dd></div>
+      </dl>
+    </div>
+    <div class="photo tilt reveal"><img data-k="visit.12" src="img/storefront.webp" alt="The GravCap Brewing storefront on Washington Street" loading="lazy" width="1200" height="800"></div>
+  </div>
+  <div class="wrap">
+    <form class="form news reveal" data-form="newsletter" novalidate>
+      <h3 data-k="visit.13">Never miss a night</h3>
+      <p data-k="visit.14">Events, new taps and app news. No spam.</p>
+      <div class="row"><label>Email<input type="email" name="email" required autocomplete="email"></label><button data-k="visit.15" class="btn" type="submit">Sign me up</button></div>
+      <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="referrer"><input type="hidden" name="page">
+      <p class="status" role="status" aria-live="polite"></p>
+      <p data-k="visit.16" class="fine">We'll only use this for events, new taps and app news.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <img data-k="page.2" src="img/logo.webp" alt="GravCap Brewing" width="64" height="74">
+  <p data-k="page.3">© GravCap Brewing · 14 N. Washington St, Oxford, MI 48371</p>
+  <p data-k="page.4" class="fine">[Social links TBD] · Please drink responsibly. Must be 21+ to drink. [Legal text TBD]</p>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Game clip">
+  <div class="lb-in">
+    <button data-k="lightbox.1" class="lb-x" id="lbClose" aria-label="Close">×</button>
+    <div class="lb-stage">
+      <figure class="lb-tv">
+        <video id="lbVideo" muted loop playsinline controls preload="none"></video>
+        <figcaption data-k="lightbox.3">On the bar TV</figcaption>
+      </figure>
+      <figure class="lb-phone" id="lbPhoneWrap" hidden>
+        <div class="lb-bezel">
+          <video id="lbPhone" muted loop playsinline autoplay preload="none"></video>
+        </div>
+        <figcaption data-k="lightbox.4">On your phone</figcaption>
+      </figure>
+    </div>
+    <div class="lb-cap"><b id="lbTitle"></b><span data-k="lightbox.2">Recorded from the real game with test players. Muted.</span></div>
+  </div>
+</dialog>
+<script src="js/site.js" defer></script>
+</body>
+</html>
